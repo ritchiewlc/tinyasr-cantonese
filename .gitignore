@@ -1,0 +1,10 @@
+.DS_Store
+build/
+*.app/
+*.tzf
+*.tzf.gz
+*.onnx
+*.pem
+*.p12
+*.log
+history.json
